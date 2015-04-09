@@ -84,7 +84,7 @@
 
 ###POST remove question
 * remove a question by _id
-* also remove all related answers
+* also remove all related answers and comments
 
 * URL:
 
