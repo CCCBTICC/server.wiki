@@ -1,24 +1,24 @@
 #Catalog
 ###Questions
-[GET question list](#get question list)
+[GET question list](#get-question-list)
 
-[GET single question](./api#get-single-question) 
+[GET single question](#get-single-question) 
 
-[POST create new question](./api#post-create-new-question) 
+[POST create new question](#post-create-new-question) 
 
-[POST remove question](./api#post-remove-question) 
+[POST remove question](#post-remove-question) 
 
 ###Answers
 
-[GET single answer](./api#get-single-answer) 
+[GET single answer](#get-single-answer) 
 
-[POST create new answer](./api#post-create-new-answer) 
+[POST create new answer](#post-create-new-answer) 
 
-[POST remove answer](./api#post-remove-answer) 
+[POST remove answer](#post-remove-answer) 
 ###Comments
-[POST create comment](./api#post-create-comment)
+[POST create comment](#post-create-comment)
 
-[POST remove comment](./api#post-remove-comment)
+[POST remove comment](#post-remove-comment)
 ********************************************************************************
 ###GET question list
 * URL:
