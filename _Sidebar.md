@@ -1,1 +1,1 @@
-[API](https://github.com/CCCBTICC/server/wiki/api)
+[APIs](https://github.com/CCCBTICC/server/wiki/api)
