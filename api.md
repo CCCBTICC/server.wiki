@@ -170,11 +170,18 @@ response example:
    }
 ```
 * response status 200/400 for success/failed.
-###POST remove comment
-URL:
 
-localhost:8080/
-#
-#
-#
-#
+###POST remove comment
+* URL:
+
+  localhost:8080/comments
+* request example:
+```json
+ {
+     "action": "remove",
+     "data": {
+         "_id": "5525b81c45812d011bc59fb6"
+     }
+ }
+```
+* response status 200/400 for success/failed.
