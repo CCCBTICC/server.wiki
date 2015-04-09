@@ -1,6 +1,6 @@
 #Catalog
 ###Questions
-[GET question list](./api#get-question-list)
+[GET question list](#get-question-list)
 
 [GET single question](./api#get-single-question) 
 
