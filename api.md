@@ -21,11 +21,11 @@
 [POST remove comment](./api#post-remove-comment)
 ********************************************************************************
 ###GET question list
-URL:
+* URL:
 
-localhost:8080/questions/list
+  localhost:8080/questions/list
 
-response example:
+* response example:
 ```json
 [
     {
@@ -40,11 +40,11 @@ response example:
 ]
 ```
 ###GET single question
-URL:
+* URL:
 
-localhost:8080/questions?id=5510b357fc789da15cd2cf1f
+  localhost:8080/questions?id=5510b357fc789da15cd2cf1f
 
-response example:
+* response example:
 ```json
 {
     "_id": "5525dfd27f133388032298e0",
@@ -63,11 +63,11 @@ response example:
 }
 ```
 ###POST create new question
-URL:
+* URL:
 
-localhost:8080/questions
+  localhost:8080/questions
 
-require example:
+* require example:
 ```json
   {
       "action": "create",
@@ -80,19 +80,59 @@ require example:
       }
   }
 ```
-response status 200/400 for success/faild.
+* response status 200/400 for success/faild.
 ###POST remove question
-URL:
+* remove a question by _id
+* also remove all related answers
 
-localhost:8080/
+* URL:
+
+  localhost:8080/questions
+
+* require example:
+```json
+  {
+      "action": "remove",
+      "data": {
+          "_id":"5510b357fc789da15cd2cf1f"
+      }
+  }
+```
+* response status 200/400 for success/faild.
 ###GET single answer
-URL:
+* URL:
 
-localhost:8080/
+  localhost:8080/answers?id=5525dfef7f133388032298e1
+```json
+response example:
+{
+    "_id": "5525dfef7f133388032298e1",
+    "description": "I hava no idea!",
+    "comments": [
+        {
+            "_id": "5525e79c7f133388032298e2",
+            "description": "comment test"
+        }
+    ]
+}
+```
+response status 200/400 for success/faild.
 ###POST create new answer
-URL:
+* create a new answer for qustion(by _id)
+* URL:
 
-localhost:8080/
+  localhost:8080/answers
+* request example:
+```json
+{
+       "action": "create",
+       "data": {
+           "description": "testtest",
+           "questionId": "5510b357fc789da15cd2cf1f"
+       }
+   }
+```
+* response status 200/400 for success/faild.
 ###POST remove answer
 URL:
 
