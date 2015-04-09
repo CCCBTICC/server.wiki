@@ -1,4 +1,4 @@
 #Catalog
 ###questions
-[GET question list](./#Catalog)
+[GET question list](./api#Catalog)
 GET 
