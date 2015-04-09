@@ -40,13 +40,71 @@ response example:
 ]
 ```
 ###GET single question
+URL:
+
+localhost:8080/questions?id=5510b357fc789da15cd2cf1f
+
+response example:
+```json
+{
+    "_id": "5525dfd27f133388032298e0",
+    "title": "what's html5",
+    "description": "what's new of html5?",
+    "tags": [
+        "javascript",
+        "html"
+    ],
+    "answers": [
+        {
+            "_id": "5525dfef7f133388032298e1",
+            "description": "I hava no idea!"
+        }
+    ]
+}
+```
 ###POST create new question
+URL:
+
+localhost:8080/questions
+
+require example:
+```json
+  {
+      "action": "create",
+      "data": {
+          "description": "what is html5?",
+          "tags": [
+              "java",
+              "javascript"
+          ]
+      }
+  }
+```
+response status 200/400 for success/faild.
 ###POST remove question
+URL:
+
+localhost:8080/
 ###GET single answer
+URL:
+
+localhost:8080/
 ###POST create new answer
+URL:
+
+localhost:8080/
 ###POST remove answer
+URL:
+
+localhost:8080/
 ###POST create comment
+URL:
+
+localhost:8080/
 ###POST remove comment
+URL:
+
+localhost:8080/
 #
 #
 #
