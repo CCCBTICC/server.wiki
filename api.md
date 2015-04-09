@@ -21,6 +21,20 @@
 [POST remove comment](./api#post-remove-comment)
 ********************************************************************************
 ###GET question list
+response example:
+```Json
+[
+    {
+        "_id": "5525dfd27f133388032298e0",
+        "title": "what's html5",
+        "description": "what's new of html5?",
+        "tags": [
+            "javascript",
+            "html"
+        ]
+    }
+]
+```
 ###GET single question
 ###POST create new question
 ###POST remove question
