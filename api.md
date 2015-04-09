@@ -80,7 +80,8 @@
       }
   }
 ```
-* response status 200/400 for success/faild.
+* response status 200/400 for success/failed.
+
 ###POST remove question
 * remove a question by _id
 * also remove all related answers
@@ -98,7 +99,8 @@
       }
   }
 ```
-* response status 200/400 for success/faild.
+* response status 200/400 for success/failed.
+
 ###GET single answer
 * URL:
 
@@ -116,7 +118,8 @@ response example:
     ]
 }
 ```
-response status 200/400 for success/faild.
+response status 200/400 for success/failed.
+
 ###POST create new answer
 * create a new answer for qustion(by _id)
 * URL:
@@ -132,7 +135,8 @@ response status 200/400 for success/faild.
        }
    }
 ```
-* response status 200/400 for success/faild.
+* response status 200/400 for success/failed.
+
 ###POST remove answer
 URL:
 
