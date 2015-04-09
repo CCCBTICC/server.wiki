@@ -118,7 +118,7 @@ response example:
     ]
 }
 ```
-response status 200/400 for success/failed.
+* response status 200/400 for success/failed.
 
 ###POST create new answer
 * create a new answer for qustion(by _id)
@@ -138,13 +138,38 @@ response status 200/400 for success/failed.
 * response status 200/400 for success/failed.
 
 ###POST remove answer
-URL:
+* URL:
 
-localhost:8080/
+  localhost:8080/answers
+
+* require example:
+```json
+ {
+     "action": "remove",
+     "data": {
+         "_id": "5511fc25456360f6698e7c51"
+     }
+ }
+```
+
+* response status 200/400 for success/failed.
+
 ###POST create comment
-URL:
+* URL:
 
-localhost:8080/
+  localhost:8080/comments
+
+* request example:
+```json
+   {
+       "action": "create",
+       "data": {
+           "description": "comment test",
+           "answerId": "5525b247055cafb91a41f7de"
+       }
+   }
+```
+* response status 200/400 for success/failed.
 ###POST remove comment
 URL:
 
