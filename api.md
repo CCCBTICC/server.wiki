@@ -21,8 +21,12 @@
 [POST remove comment](./api#post-remove-comment)
 ********************************************************************************
 ###GET question list
+URL:
+
+localhost:8080/questions/list
+
 response example:
-```Json
+```json
 [
     {
         "_id": "5525dfd27f133388032298e0",
