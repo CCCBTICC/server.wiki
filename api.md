@@ -3,20 +3,19 @@
 [GET question list](./api#get-question-list)
 [GET single question](./api#get-single-question) 
 [POST create new question](./api#post-create-new-question) 
-[POST remove question by _id](./api#post-remove-question-by-_id) 
+[POST remove question](./api#post-remove-question) 
 ###answers
-[GET single answer](./api#) 
-[POST create new answer for qustion(by _id)](./api#) 
-[POST remove answer by _id](./api#) 
-
+[GET single answer](./api#get-single-answer) 
+[POST create new answer](./api#post-create-new-answer) 
+[POST remove answer](./api#post-remove-answer) 
 
 #GET question list
 #GET single question
 #POST create new question
-#POST remove question by _id
-#
-#
-#
+#POST remove question
+#GET single answer
+#POST create new answer
+#POST remove answer
 #
 #
 #
