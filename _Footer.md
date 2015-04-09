@@ -1,1 +1,1 @@
-This is a footer
+[Back to top](#top)
